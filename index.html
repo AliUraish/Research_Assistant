@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f4f4" />
+    <meta name="description" content="Read, annotate, and discuss research papers." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Researcher</title>
+    <script>
+      // Apply the saved theme before the first paint.
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('researcher-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch { /* The app sets the theme once it loads. */ }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
